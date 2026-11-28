@@ -1,7 +1,3 @@
-# PromptGuard-Proxy
-
-**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
-
 <div align="center">
 
 <img src="docs/logo.png" width="96" alt="PromptGuard-Proxy Logo" />
@@ -15,6 +11,9 @@
 [https://img.shields.io/badge/GUI-Swing%20%2B%20FlatLaf-3186FF]
 [https://img.shields.io/badge/License-MIT-brightgreen]
 
+# PromptGuard-Proxy
+
+**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
 </div>
 
 
