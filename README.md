@@ -19,7 +19,7 @@ PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分
 
 ## 界面预览
 
-> 上传截图前，请先将截图保存至项目 `docs/` 目录，并务必对请求头中的 `Authorization: Bearer ...` 做打码处理。
+![首页展示图1](E:\Projects\OriginCode\我的学习资料\面向对象的编程java\PromptGuard-Proxy\PromptGuard-Proxy\docs\首页展示图1.png)
 
 ### 主界面：实时脱敏对比与云端响应
 
