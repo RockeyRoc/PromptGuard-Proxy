@@ -1,15 +1,13 @@
 # PromptGuard-Proxy
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/176b8ff5-3f77-4044-9966-1728a7eb24cb" />
+**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
+
+<img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/176b8ff5-3f77-4044-9966-1728a7eb24cb" />
 
 
 <div align="center">
 
 <img src="docs/logo.png" width="96" alt="PromptGuard-Proxy Logo" />
-
-# PromptGuard-Proxy
-
-**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
 
 [[https://img.shields.io/github/v/release/RockeyRoc/PromptGuard-Proxy?color=orange]](https://github.com/RockeyRoc/PromptGuard-Proxy/releases)
 [[https://img.shields.io/github/stars/RockeyRoc/PromptGuard-Proxy?style=social]](https://github.com/RockeyRoc/PromptGuard-Proxy/stargazers)
@@ -24,7 +22,7 @@
 
 
 
-**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关。**
+
 
 PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分析**与 **LLM 安全网关（反向代理）**双模式能力：既支持对普通 HTTP 流量进行明文抓包与 16 进制（Hex Dump）分析、自动识别 HTTPS/TLS 加密隧道并给出提示，也能在发往云端大模型（如 DeepSeek、OpenAI、通义千问等 OpenAI 兼容接口）前实时拦截提示词注入并自动脱敏敏感信息（PII / API Key / 内网 IP），一键导出 Markdown 安全审计报告。
 
