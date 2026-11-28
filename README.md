@@ -2,9 +2,6 @@
 
 **轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
 
-<img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/176b8ff5-3f77-4044-9966-1728a7eb24cb" />
-
-
 <div align="center">
 
 <img src="docs/logo.png" width="96" alt="PromptGuard-Proxy Logo" />
