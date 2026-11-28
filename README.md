@@ -38,13 +38,13 @@ PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分
 
 ## 界面预览
 
-<img src='docs/首页展示图1.png'>
-
 ### 主界面：实时脱敏对比与云端响应
 
+<img src='docs/首页展示图1.png'>
 
 ### 内置 LLM 安全网关快速测试弹窗
 
+<img src='docs/快速测试弹窗.png'>
 
 ## 架构与数据流
 
