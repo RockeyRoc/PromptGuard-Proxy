@@ -22,7 +22,9 @@
   <img src="https://img.shields.io/badge/GUI-FlatLaf-3186FF" alt="GUI" />
   <img src="https://img.shields.io/badge/License-MIT-339933" alt="License" />
 </p>
+
 </div>
+
 
 PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分析**与 **LLM 安全网关（反向代理）**双模式能力：既支持对普通 HTTP 流量进行明文抓包与 16 进制（Hex Dump）分析、自动识别 HTTPS/TLS 加密隧道并给出提示，也能在发往云端大模型（如 DeepSeek、OpenAI、通义千问等 OpenAI 兼容接口）前实时拦截提示词注入并自动脱敏敏感信息（PII / API Key / 内网 IP），一键导出 Markdown 安全审计报告。
 
@@ -36,13 +38,12 @@ PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分
 
 ## 界面预览
 
-### 主界面：实时脱敏对比与云端响应
-
 <img src='docs/首页展示图1.png'>
 
-### 内置 LLM 安全网关快速测试弹窗
+### 主界面：实时脱敏对比与云端响应
 
-<img src='docs/快速测试弹窗.png'>
+
+### 内置 LLM 安全网关快速测试弹窗
 
 
 ## 架构与数据流
