@@ -19,7 +19,7 @@ PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分
 
 ## 界面预览
 
-[docs/首页展示图1.png]
+<<img src=docs/首页展示图1.png'>
 
 ### 主界面：实时脱敏对比与云端响应
 
