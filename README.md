@@ -1,28 +1,28 @@
-# PromptGuard-Proxy
-
-**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
-
-<img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/176b8ff5-3f77-4044-9966-1728a7eb24cb" />
-
-
 <div align="center">
 
 <img src="docs/logo.png" width="96" alt="PromptGuard-Proxy Logo" />
 
-[[https://img.shields.io/github/v/release/RockeyRoc/PromptGuard-Proxy?color=orange]](https://github.com/RockeyRoc/PromptGuard-Proxy/releases)
-[[https://img.shields.io/github/stars/RockeyRoc/PromptGuard-Proxy?style=social]](https://github.com/RockeyRoc/PromptGuard-Proxy/stargazers)
-[[https://img.shields.io/github/forks/RockeyRoc/PromptGuard-Proxy?style=social]](https://github.com/RockeyRoc/PromptGuard-Proxy/network/members)
-[https://img.shields.io/github/last-commit/RockeyRoc/PromptGuard-Proxy?color=yellow]
-[https://img.shields.io/badge/Java-17%2B-ED8B00?logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/Maven-3.8%2B-C71A36?logo=apachemaven&logoColor=white]
-[https://img.shields.io/badge/GUI-Swing%20%2B%20FlatLaf-3186FF]
-[https://img.shields.io/badge/License-MIT-brightgreen]
+# PromptGuard-Proxy
 
+### 轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关
+
+<p>
+  <a href="https://github.com/RockeyRoc/PromptGuard-Proxy/releases">Releases</a> ·
+  <a href="#架构与数据流">Architecture</a> ·
+  <a href="#快速开始">Quick Start</a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/v/release/RockeyRoc/PromptGuard-Proxy?label=release" alt="Release" />
+  <img src="https://img.shields.io/github/stars/RockeyRoc/PromptGuard-Proxy?label=stars" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/RockeyRoc/PromptGuard-Proxy?label=forks" alt="Forks" />
+  <img src="https://img.shields.io/github/last-commit/RockeyRoc/PromptGuard-Proxy?label=last%20commit" alt="Last commit" />
+  <img src="https://img.shields.io/badge/Java-17%2B-ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/Maven-3.8%2B-C71A36" alt="Maven" />
+  <img src="https://img.shields.io/badge/GUI-FlatLaf-3186FF" alt="GUI" />
+  <img src="https://img.shields.io/badge/License-MIT-339933" alt="License" />
+</p>
 </div>
-
-
-
-
 
 PromptGuard-Proxy 在本地端口同时提供**传统 HTTP/HTTPS 代理抓包分析**与 **LLM 安全网关（反向代理）**双模式能力：既支持对普通 HTTP 流量进行明文抓包与 16 进制（Hex Dump）分析、自动识别 HTTPS/TLS 加密隧道并给出提示，也能在发往云端大模型（如 DeepSeek、OpenAI、通义千问等 OpenAI 兼容接口）前实时拦截提示词注入并自动脱敏敏感信息（PII / API Key / 内网 IP），一键导出 Markdown 安全审计报告。
 
