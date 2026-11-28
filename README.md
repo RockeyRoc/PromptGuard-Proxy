@@ -1,7 +1,26 @@
 # PromptGuard-Proxy
 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/176b8ff5-3f77-4044-9966-1728a7eb24cb" />
 
 
+<div align="center">
+
+<img src="docs/logo.png" width="96" alt="PromptGuard-Proxy Logo" />
+
+# PromptGuard-Proxy
+
+**轻量级纯 Java 代理抓包与大模型（LLM）流量安全审计网关**
+
+[[https://img.shields.io/github/v/release/RockeyRoc/PromptGuard-Proxy?color=orange]](https://github.com/RockeyRoc/PromptGuard-Proxy/releases)
+[[https://img.shields.io/github/stars/RockeyRoc/PromptGuard-Proxy?style=social]](https://github.com/RockeyRoc/PromptGuard-Proxy/stargazers)
+[[https://img.shields.io/github/forks/RockeyRoc/PromptGuard-Proxy?style=social]](https://github.com/RockeyRoc/PromptGuard-Proxy/network/members)
+[https://img.shields.io/github/last-commit/RockeyRoc/PromptGuard-Proxy?color=yellow]
+[https://img.shields.io/badge/Java-17%2B-ED8B00?logo=openjdk&logoColor=white]
+[https://img.shields.io/badge/Maven-3.8%2B-C71A36?logo=apachemaven&logoColor=white]
+[https://img.shields.io/badge/GUI-Swing%20%2B%20FlatLaf-3186FF]
+[https://img.shields.io/badge/License-MIT-brightgreen]
+
+</div>
 
 
 
