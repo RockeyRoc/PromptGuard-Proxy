@@ -99,7 +99,7 @@ javaw -jar "D:\Tools\PromptGuard\promptguard-proxy-1.0.0.jar"
 ### 方式二：从源码编译打包
 
 ```bash
-git clone https://github.com/<你的用户名>/PromptGuard-Proxy.git
+git clone https://github.com/RockeyRoc/PromptGuard-Proxy.git
 cd PromptGuard-Proxy
 mvn clean package
 java -jar target/promptguard-proxy-1.0.0.jar
